@@ -1,4 +1,8 @@
-# Huygens' Refractory: 3D Optical Bench
+# LumenTrace 3D: Optical Bench
+
+> Renamed from **Huygens' Refractory** in version 0.2.0. If you have 0.1.x
+> installed, uninstall it once (Settings → Apps) and install the latest version;
+> 0.1.x cannot update itself across the rename.
 
 A true 3D optical bench for Windows 11 and Windows 10: place optical parts in
 3D space, turn the view as in a CAD program, and trace rays through them,
@@ -14,8 +18,8 @@ kept elsewhere.
 
 ## Download and install
 
-1. Open [Releases](https://github.com/huygens-debug/huygens-refractory-releases/releases/latest).
-2. Under **Assets**, download `HuygensRefractory-win-Setup.exe`.
+1. Open [Releases](https://github.com/huygens-debug/lumentrace-3d-releases/releases/latest).
+2. Under **Assets**, download `LumenTrace3D-win-Setup.exe`.
 3. Run it. It installs in a few seconds and opens the app. A shortcut is
    added to the Start menu and the desktop.
 
@@ -24,7 +28,7 @@ nothing to system folders, and works offline once installed.
 
 ## The warnings you will see (the app is not code-signed)
 
-Huygens' Refractory is free software from an independent developer and is not
+LumenTrace 3D is free software from an independent developer and is not
 code-signed (signing costs money every year). Windows will warn you because it
 doesn't recognise the publisher. That's expected for unsigned free software.
 
@@ -32,7 +36,7 @@ doesn't recognise the publisher. That's expected for unsigned free software.
 - Windows SmartScreen may show "Windows protected your PC". Click **More info**, then **Run anyway**.
 - To check the file is genuine, compare its SHA-256 checksum with the one on
   the release page. In PowerShell, in your Downloads folder:
-  `Get-FileHash .\HuygensRefractory-win-Setup.exe`
+  `Get-FileHash .\LumenTrace3D-win-Setup.exe`
 
 Some company PCs block unsigned apps. If yours does, ask your IT department.
 
@@ -43,11 +47,11 @@ the app offers updates itself. Updates never touch your work.
 
 ## Uninstall
 
-Settings → Apps → Installed apps → Huygens' Refractory → Uninstall.
-Your work in `Documents\Huygens' Refractory\` and your settings are kept.
+Settings → Apps → Installed apps → LumenTrace 3D → Uninstall.
+Your work in `Documents\LumenTrace 3D\` and your settings are kept.
 
 ## Reporting a problem
 
 Open an issue on this repository's **Issues** tab. Please include the app
 version (shown in the app) and, if possible, the log file from
-`%LocalAppData%\HuygensRefractory-cache\logs\app.log`.
+`%LocalAppData%\LumenTrace3D-cache\logs\app.log`.
